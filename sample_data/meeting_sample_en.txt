@@ -1,0 +1,6 @@
+Sarah (PM): Let's keep this quick. The Q1 pricing dashboard launch is slipping because Finance hasn't signed off on the new margin formulas yet.
+David (Data): Correct. Without their sign-off, I can't finalize the SQL views. Also, the staging server has been timing out since yesterday and IT hasn't given us an ETA on the fix.
+Sarah (PM): Okay, let's officially push the rollout from January 18 to January 25 so we don't ship broken numbers. Emily, can you follow up with Finance and get the formulas approved by this Friday?
+Emily (Strategy): Sure, I'll set up a quick call with them today and close it by Friday.
+David (Data): Great. Once IT restores staging, I'll run the validation suite—it takes about a day, though I don't know when staging will be back.
+Sarah (PM): One last thing: we need an executive one-pager for the steering committee next Wednesday. Someone needs to pull the adoption metrics, we'll decide who owns it offline.

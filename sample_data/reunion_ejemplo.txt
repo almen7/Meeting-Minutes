@@ -1,0 +1,6 @@
+Camila (PO): Ya chiquillos, partamos rápido. El lanzamiento del nuevo módulo de reportes se atrasó porque Operaciones todavía no valida los campos del dashboard.
+Matías (Tech): Sí, sin esa validación no podemos pasar a QA. Además el ambiente de pruebas se cayó ayer y TI todavía no nos da respuesta del ticket.
+Camila (PO): Ok, entonces acordemos mover la salida a producción del 15 al 22 de enero para no salir apurados. Sofía, ¿tú puedes presionar a Operaciones para tener la validación lista este jueves?
+Sofía (Ops): Dale, yo me encargo y les mando el correo hoy en la tarde para cerrarlo el jueves.
+Matías (Tech): Perfecto. Apenas TI levante el ambiente yo corro las pruebas de integración, debería tomarme dos días, pero no sé cuándo van a responder.
+Camila (PO): Ya, también hay que preparar la presentación de avance para gerencia el próximo martes, alguien tiene que armar los gráficos de avance. Después vemos quién la toma.
